@@ -1,0 +1,3 @@
+# Homologação V3
+
+Chromium DOM: 145 figuras percorridas, 12 grupos, 10.000 eventos de clique, 1 troca durante a rajada, 6 dimensões de tela, limites de posição, teclado, alvo, perfil suave, PIN correto/incorreto, gesto diagonal, persistência simulada após recarga, movimento reduzido, zero erros JS. Navegação real bloqueada pela política do ambiente; WebCrypto foi simulado na interface do navegador com PBKDF2 real executado por Python. PWA/offline/dispositivo físico não homologados. GitHub Pages: deploy concluído com sucesso. Primeiro build APK falhou por sdkmanager indisponível no runner; corrigido pela instalação explícita do SDK.

@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android { namespace 'br.com.cliquedivertido'; compileSdk 35
+ defaultConfig { applicationId 'br.com.cliquedivertido'; minSdk 26; targetSdk 35; versionCode 310; versionName '3.1' }
+ sourceSets { main { assets.srcDirs = [layout.buildDirectory.dir('generated/game').get().asFile]; res.srcDirs += [layout.buildDirectory.dir('generated/icon').get().asFile] } }
+}
+tasks.register('copyGame', Copy) { from('../../') { include 'index.html', 'manifest.webmanifest', 'icone/**' }; into layout.buildDirectory.dir('generated/game') }
+tasks.register('copyIcon', Copy) { from('../../icone/android-icon-192x192.png'); into layout.buildDirectory.dir('generated/icon/drawable'); rename { 'app_icon.png' } }
+tasks.named('preBuild').configure { dependsOn 'copyGame', 'copyIcon' }
