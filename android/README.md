@@ -1,0 +1,2 @@
+# Android — Clique Divertido
+WebView local, sem permissão de internet, com recursos embutidos. Android 8.0+ (API 26). Build de teste: JDK 17, SDK 35, Gradle 8.9: gradle -p android :app:assembleDebug. A Action verifica a assinatura e publica uma pré-release apenas após build bem-sucedido. A chave de debug não é adequada para publicação comercial; usar uma chave de release persistente para atualizações futuras. Não é modo quiosque do sistema. A instalação física ainda precisa ser validada.
