@@ -8,7 +8,7 @@
 <header><div class="brand"><span class="logo" aria-hidden="true">✿</span><div><h1>Clique Divertido</h1><p>Descubra no seu ritmo</p></div></div><div class="actions"><button id="full" type="button" aria-label="Tela cheia" title="Tela cheia">⛶</button><button id="settings" type="button" aria-label="Configurações">⚙ <span>Ajustes</span></button></div></header>
 <main><div class="topline"><span id="groupLabel" class="badge">Formas geométricas</span><span id="modeLabel" class="mode">Suave</span></div><div id="play" role="button" tabindex="0" aria-label="Área de brincar. Toque ou pressione Enter para descobrir outra figura"><div id="figure" aria-hidden="true"></div><div id="hint" aria-hidden="true">Toque em qualquer lugar</div></div><div class="bottomline"><span id="name" aria-live="polite" aria-atomic="true">Círculo</span><span>Sem pressa, sem pontuação.</span></div></main>
 <footer><span>Um espaço para brincar.</span><button id="about" type="button">Sobre e privacidade</button></footer>
-<dialog id="panel" aria-labelledby="panelTitle"><div class="dialoghead"><div><h2 id="panelTitle">Do seu jeito</h2><p>Escolha o que torna a brincadeira confortável.</p></div><button id="close" type="button" aria-label="Fechar ajustes">×</button></div><div class="section"><h3>Estilo de brincadeira</h3><div id="profiles" class="profiles"><button data-profile="calm">Suave</button><button data-profile="classic">Clássico</button><button data-profile="still">Sem movimento</button></div></div><div class="section"><h3>Grupos de interesse</h3><p>Selecione um ou mais grupos.</p><div id="groups" class="groups"></div></div><div class="section fields"><label>Movimento<select id="motion"><option value="slow">Lento</option><option value="normal">Moderado</option><option value="off">Desligado (figura fixa)</option></select></label><label>Paleta<select id="palette"><option value="pastel">Pastel</option><option value="vivid">Vibrante</option><option value="contrast">Alto contraste</option></select></label><label>Interação<select id="interaction"><option value="any">Toque em qualquer ponto</option><option value="target">Toque na figura</option><option value="center">Figura central fixa</option></select></label><label>Tamanho<select id="size"><option value="medium">Médio</option><option value="large">Grande</option><option value="small">Pequeno</option><option value="vary">Variável</option></select></label><label>Sequência<select id="order"><option value="shuffle">Variada sem repetição</option><option value="sequence">Previsível</option><option value="repeat">Repetir a mesma figura</option></select></label><label>Ao tocar na figura<select id="touchEffect"><option value="gentle">Carinho e próxima figura</option><option value="keep">Carinho sem trocar</option><option value="instant">Troca imediata (original)</option></select></label><label>Intervalo entre mudanças<select id="interval"><option value="650">Suave (650 ms)</option><option value="1000">Lento (1 s)</option><option value="350">Moderado (350 ms)</option></select></label></div><div class="section checks"><label><input id="names" type="checkbox"> Mostrar nome da figura</label><label><input id="quiet" type="checkbox"> Ocultar instruções durante a brincadeira</label><label><input id="fixedColor" type="checkbox"> Manter as cores fixas</label></div><div class="dialogfoot"><button id="reset" type="button">Restaurar padrão</button><button id="done" class="primary" type="button">Voltar a brincar</button></div></dialog>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="dialoghead"><div><h2 id="panelTitle">Do seu jeito</h2><p>Escolha o que torna a brincadeira confortável.</p></div><button id="close" type="button" aria-label="Fechar ajustes">×</button></div><div class="section"><h3>Estilo de brincadeira</h3><div id="profiles" class="profiles"><button data-profile="calm">Suave</button><button data-profile="classic">Clássico</button><button data-profile="still">Sem movimento</button></div></div><div class="section"><h3>Grupos de interesse</h3><p>Selecione um ou mais grupos.</p><div id="groups" class="groups"></div><p id="preferidos" hidden></p></div><div class="section fields"><label>Movimento<select id="motion"><option value="slow">Lento</option><option value="normal">Moderado</option><option value="off">Desligado (figura fixa)</option></select></label><label>Paleta<select id="palette"><option value="pastel">Pastel</option><option value="vivid">Vibrante</option><option value="contrast">Alto contraste</option></select></label><label>Interação<select id="interaction"><option value="any">Toque em qualquer ponto</option><option value="target">Toque na figura</option><option value="center">Figura central fixa</option></select></label><label>Tamanho<select id="size"><option value="medium">Médio</option><option value="large">Grande</option><option value="small">Pequeno</option><option value="vary">Variável</option></select></label><label>Sequência<select id="order"><option value="shuffle">Variada sem repetição</option><option value="sequence">Previsível</option><option value="repeat">Repetir a mesma figura</option></select></label><label>Ao tocar na figura<select id="touchEffect"><option value="gentle">Carinho e próxima figura</option><option value="keep">Carinho sem trocar</option><option value="instant">Troca imediata (original)</option></select></label><label>Intervalo entre mudanças<select id="interval"><option value="650">Suave (650 ms)</option><option value="1000">Lento (1 s)</option><option value="350">Moderado (350 ms)</option></select></label></div><div class="section checks"><label><input id="names" type="checkbox"> Mostrar nome da figura</label><label><input id="quiet" type="checkbox"> Ocultar instruções durante a brincadeira</label><label><input id="fixedColor" type="checkbox"> Manter as cores fixas</label></div><div class="dialogfoot"><button id="reset" type="button">Restaurar padrão</button><button id="done" class="primary" type="button">Voltar a brincar</button></div></dialog>
 <dialog id="info" aria-labelledby="infoTitle"><div class="dialoghead"><h2 id="infoTitle">Sobre o Clique Divertido</h2><button id="closeInfo" aria-label="Fechar" type="button">×</button></div><p>Brincadeira visual livre, sem metas, com sons opcionais e sem anúncios. As preferências são guardadas apenas neste navegador, quando possível. Não há cadastro, rastreamento nem envio de dados pelo jogo.</p><p>Não é tratamento, ferramenta diagnóstica ou substituto de acompanhamento profissional. Cada pessoa pode preferir estímulos diferentes.</p><p>Versão 3.1 · Douglas Corrêa Cavasso</p><button id="okInfo" class="primary" type="button">Fechar</button></dialog>
 <script>'use strict';
 // All geometry and illustrated items are original inline vectors. Other groups use Unicode symbols.
@@ -50,7 +50,134 @@ for(const [g,rows] of Object.entries(symbols)) rows.forEach(([n,e],i)=>add(g,g+'
 // Extra groups may be added by defining a group and calling add with a unique id.
 window.CliqueCatalog=Object.freeze({groups:Object.freeze(groups),items:Object.freeze(items)});
 })();
-</script><script>'use strict';
+</script>
+<script id="grafo-aprendizado">
+/* Grafo de aprendizado padrão (versão JS, sem dependências) — mesmo modelo do grafo_aprendizado.py.
+ * Nós: estados e ações. Arestas: estado --ação--> estado com pesos de acerto e erro.
+ * Persistência: localStorage no navegador (chave por projeto) ou qualquer objeto {getItem,setItem}.
+ * Exporta eventos no formato do MNEMOS (project, task, schema_id, x, y, event_id, source).
+ */
+(function (raiz, fabrica) {
+  if (typeof module === 'object' && module.exports) module.exports = fabrica();
+  else raiz.GrafoAprendizado = fabrica();
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+  var VERSAO = 1, SCHEMA = 'grafo-transicao-v1';
+  function agora() { return new Date().toISOString(); }
+  function novoId() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 10); }
+  function wilson(acertos, total, z) {
+    z = z || 1.96;
+    if (total <= 0) return 0;
+    var p = acertos / total, den = 1 + z * z / total, centro = p + z * z / (2 * total);
+    var margem = z * Math.sqrt(p * (1 - p) / total + z * z / (4 * total * total));
+    return Math.max(0, (centro - margem) / den);
+  }
+  function texto(v, nome) { if (typeof v !== 'string' || !v.trim()) throw new Error(nome + ' precisa ser texto não vazio'); }
+
+  function Grafo(projeto, opcoes) {
+    if (!(this instanceof Grafo)) return new Grafo(projeto, opcoes);
+    texto(projeto, 'projeto');
+    opcoes = opcoes || {};
+    this.projeto = projeto; this.tarefa = opcoes.tarefa || 'uso';
+    this.armazenamento = opcoes.armazenamento !== undefined ? opcoes.armazenamento
+      : (typeof localStorage !== 'undefined' ? localStorage : null);
+    this.chave = 'grafo-aprendizado:' + projeto;
+    this.maxEventos = opcoes.maxEventos || 5000; // o histórico tem teto; os pesos das arestas nunca se perdem
+    this.dados = { formato: 'grafo-aprendizado', versao: VERSAO, projeto: projeto, tarefa: this.tarefa, arestas: {}, eventos: [], ids: {} };
+    this._carregar();
+  }
+  Grafo.wilson = wilson; Grafo.SCHEMA_MNEMOS = SCHEMA;
+
+  Grafo.prototype._carregar = function () {
+    if (!this.armazenamento) return;
+    var bruto = null;
+    try { bruto = this.armazenamento.getItem(this.chave); } catch (e) { bruto = null; }
+    if (!bruto) return;
+    try {
+      var d = JSON.parse(bruto);
+      if (d && d.formato === 'grafo-aprendizado' && d.versao <= VERSAO) this.dados = d;
+    } catch (e) { /* dado corrompido: começa vazio sem quebrar o programa */ }
+  };
+  Grafo.prototype._salvar = function () {
+    if (!this.armazenamento) return;
+    try { this.armazenamento.setItem(this.chave, JSON.stringify(this.dados)); } catch (e) { /* cota cheia: segue em memória */ }
+  };
+  Grafo.prototype.registrar = function (origem, acao, destino, sucesso, peso, contexto, eventoId, quando) {
+    texto(origem, 'origem'); texto(acao, 'acao'); texto(destino, 'destino');
+    peso = peso === undefined || peso === null ? 1 : Number(peso);
+    if (!isFinite(peso) || peso <= 0) throw new Error('peso precisa ser positivo');
+    eventoId = eventoId || novoId();
+    if (this.dados.ids[eventoId]) return eventoId;
+    var q = quando || agora(), k = JSON.stringify([origem, acao, destino]);
+    var a = this.dados.arestas[k] || (this.dados.arestas[k] = { origem: origem, acao: acao, destino: destino, acertos: 0, erros: 0, ultimo: q });
+    if (sucesso) a.acertos += peso; else a.erros += peso;
+    if (q > a.ultimo) a.ultimo = q;
+    var ev = { id: eventoId, origem: origem, acao: acao, destino: destino, sucesso: !!sucesso, peso: peso, criado: q };
+    if (contexto !== undefined && contexto !== null) ev.contexto = contexto;
+    this.dados.eventos.push(ev); this.dados.ids[eventoId] = 1;
+    while (this.dados.eventos.length > this.maxEventos) delete this.dados.ids[this.dados.eventos.shift().id];
+    this._salvar();
+    return eventoId;
+  };
+  Grafo.prototype.arestas = function (origem) {
+    var lista = [], d = this.dados.arestas;
+    Object.keys(d).forEach(function (k) { if (origem === undefined || d[k].origem === origem) lista.push(Object.assign({}, d[k])); });
+    lista.sort(function (x, y) { return (x.origem + '\u0000' + x.acao + '\u0000' + x.destino) < (y.origem + '\u0000' + y.acao + '\u0000' + y.destino) ? -1 : 1; });
+    return lista;
+  };
+  Grafo.prototype.probabilidade = function (origem, acao) {
+    var s = 0, e = 0;
+    this.arestas(origem).forEach(function (a) { if (a.acao === acao) { s += a.acertos; e += a.erros; } });
+    return (s + 1) / (s + e + 2);
+  };
+  Grafo.prototype.sugerir = function (origem, limite, minimo) {
+    limite = limite || 3; minimo = minimo || 0;
+    var por = {};
+    this.arestas(origem).forEach(function (a) {
+      var it = por[a.acao] || (por[a.acao] = { acao: a.acao, acertos: 0, erros: 0, destinos: {} });
+      it.acertos += a.acertos; it.erros += a.erros;
+      it.destinos[a.destino] = (it.destinos[a.destino] || 0) + a.acertos;
+    });
+    var saida = [];
+    Object.keys(por).forEach(function (k) {
+      var it = por[k], nota = wilson(it.acertos, it.acertos + it.erros);
+      if (nota < minimo) return;
+      var melhor = Object.keys(it.destinos).sort(function (x, y) { return it.destinos[y] - it.destinos[x] || (x < y ? 1 : -1); })[0];
+      saida.push({ acao: it.acao, destino: melhor, nota: Math.round(nota * 1e6) / 1e6, acertos: it.acertos, erros: it.erros });
+    });
+    saida.sort(function (x, y) { return y.nota - x.nota || y.acertos - x.acertos || (x.acao < y.acao ? -1 : 1); });
+    return saida.slice(0, limite);
+  };
+  Grafo.prototype.estatisticas = function () {
+    var est = {}, ac = {};
+    this.arestas().forEach(function (a) { est[a.origem] = 1; est[a.destino] = 1; ac[a.acao] = 1; });
+    return { estados: Object.keys(est).length, acoes: Object.keys(ac).length, arestas: Object.keys(this.dados.arestas).length, eventos: this.dados.eventos.length };
+  };
+  Grafo.prototype.exportarMnemos = function (desde) {
+    var self = this;
+    return this.dados.eventos.filter(function (e) { return !desde || e.criado > desde; }).map(function (e) {
+      var x = { origem: e.origem, acao: e.acao, destino: e.destino, peso: e.peso };
+      if (e.contexto !== undefined) x.contexto = e.contexto;
+      return { project: self.projeto, task: self.tarefa, schema_id: SCHEMA, x: x, y: e.sucesso, event_id: e.id, source: 'grafo-aprendizado', created: e.criado };
+    });
+  };
+  Grafo.prototype.exportarJson = function () {
+    return { formato: 'grafo-aprendizado', versao: VERSAO, projeto: this.projeto, tarefa: this.tarefa, arestas: this.arestas(), eventos: this.exportarMnemos() };
+  };
+  Grafo.prototype.importarJson = function (d) {
+    if (!d || d.formato !== 'grafo-aprendizado') throw new Error('formato desconhecido');
+    var n = 0, self = this;
+    (d.eventos || []).forEach(function (ev) {
+      var antes = self.dados.eventos.length, x = ev.x;
+      self.registrar(x.origem, x.acao, x.destino, !!ev.y, x.peso, x.contexto, ev.event_id, ev.created);
+      n += self.dados.eventos.length - antes;
+    });
+    return n;
+  };
+  return Grafo;
+});
+</script>
+<script>'use strict';
 (()=>{
 const $=id=>document.getElementById(id),play=$('play'),figure=$('figure'),panel=$('panel'),info=$('info');
 const {groups,items}=window.CliqueCatalog;
@@ -78,7 +205,12 @@ function refresh(){cancelTouch();document.body.dataset.palette=config.palette;do
 function advance(x,y,keyboard,feedback=true){current=next();if(!config.fixedColor&&config.order!=='repeat')colorIndex=(colorIndex+1)%colors[config.palette].length;chosenFactor=config.size==='vary'&&motion()!=='off'?[.72,.88,1,1.16,1.32][randomInt(5)]:1;paint();layout(true,keyboard?null:{x,y});if(feedback)reaction3();}
 function cancelTouch(){clearTimeout(touchTimer);touchTimer=0;touchAnim?.cancel();touchAnim=null;figure.classList.remove('care');}
 function gentleTouch(){figure.classList.add('care');const child=figure.firstElementChild;if(motion()==='off'||!child?.animate)return;const theme=current.g;const middle=theme==='dino'?'scale(1.045) rotate(2deg)':theme==='flowers'?'scale(1.055)':theme==='toys'?'scale(1.04) rotate(-2deg)':'scale(1.05)';touchAnim=child.animate([{transform:'scale(1)'},{transform:middle},{transform:'scale(1)'}],{duration:340,easing:'ease-in-out'});}
-function activate(x,y,keyboard=false){if(panel.open||info.open||touchTimer)return false;const now=performance.now();if(now-last<config.interval)return false;const r=figure.getBoundingClientRect(),a=play.getBoundingClientRect();const hit=keyboard?config.interaction==='target':x+a.left>=r.left&&x+a.left<=r.right&&y+a.top>=r.top&&y+a.top<=r.bottom;if(config.interaction==='target'&&!hit)return false;last=now;if(first){first=false;$('hint').hidden=true;}if(hit&&config.touchEffect!=='instant'){gentleTouch();sound3(true);touchTimer=setTimeout(()=>{touchTimer=0;figure.classList.remove('care');touchAnim=null;if(panel.open||info.open||pinDialog.open||document.hidden)return;if(config.touchEffect==='gentle')advance(x,y,keyboard,false);},360);return true;}advance(x,y,keyboard);return true;}
+// Grafo de aprendizado: figura tocada = acerto, toque fora da figura = erro. Só nomes de grupos e figuras, só neste aparelho.
+let grafo=null;try{grafo=new GrafoAprendizado('Clique-Divertido')}catch{}
+function aprender(hit){try{grafo?.registrar('grupo:'+current.g,'tocar:'+current.id,hit?'figura':'fora',hit)}catch{}}
+function preferidos(){const soma={};for(const a of grafo?.arestas()??[]){const g=a.origem.slice(6);soma[g]=(soma[g]||0)+a.acertos}return Object.keys(soma).filter(g=>soma[g]>0&&Object.hasOwn(groups,g)).sort((a,b)=>soma[b]-soma[a]).slice(0,3)}
+window.CliqueGrafo=Object.freeze({sugerir:()=>preferidos(),exportarMnemos:()=>grafo?.exportarMnemos()??[]});
+function activate(x,y,keyboard=false){if(panel.open||info.open||touchTimer)return false;const now=performance.now();if(now-last<config.interval)return false;const r=figure.getBoundingClientRect(),a=play.getBoundingClientRect();const hit=keyboard?config.interaction==='target':x+a.left>=r.left&&x+a.left<=r.right&&y+a.top>=r.top&&y+a.top<=r.bottom;if(!keyboard||hit)aprender(hit);if(config.interaction==='target'&&!hit)return false;last=now;if(first){first=false;$('hint').hidden=true;}if(hit&&config.touchEffect!=='instant'){gentleTouch();sound3(true);touchTimer=setTimeout(()=>{touchTimer=0;figure.classList.remove('care');touchAnim=null;if(panel.open||info.open||pinDialog.open||document.hidden)return;if(config.touchEffect==='gentle')advance(x,y,keyboard,false);},360);return true;}advance(x,y,keyboard);return true;}
 play.addEventListener('click',e=>{const r=play.getBoundingClientRect();activate(e.clientX-r.left,e.clientY-r.top,e.detail===0)});
 play.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!e.repeat)activate(0,0,true);}});
 function sync(){for(const key of ['motion','palette','interaction','size','order','interval','touchEffect'])$(key).value=String(config[key]);for(const key of ['names','quiet','fixedColor'])$(key).checked=config[key];for(const b of $('groups').querySelectorAll('button')){const active=config.groups.includes(b.dataset.group);b.setAttribute('aria-pressed',String(active));b.disabled=active&&config.groups.length===1;}for(const b of $('profiles').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.profile===config.profile));}
@@ -88,7 +220,7 @@ for(const b of $('profiles').querySelectorAll('button'))b.addEventListener('clic
 for(const key of ['motion','palette','interaction','size','order','interval','touchEffect'])$(key).addEventListener('change',e=>update({[key]:key==='interval'?Number(e.target.value):e.target.value,...(['motion','palette','interaction','size','interval'].includes(key)?{profile:'custom'}:{})}));
 for(const key of ['names','quiet','fixedColor'])$(key).addEventListener('change',e=>update({[key]:e.target.checked}));
 $('reset').addEventListener('click',()=>{config=sanitize(null);current=items[0];bag=[];chosenFactor=1;colorIndex=0;rendered=false;first=true;$('hint').hidden=false;last=-Infinity;save();refresh();});
-$('settings').addEventListener('click',()=>panel.showModal());$('close').addEventListener('click',()=>panel.close());$('done').addEventListener('click',()=>panel.close());$('about').addEventListener('click',()=>info.showModal());$('closeInfo').addEventListener('click',()=>info.close());$('okInfo').addEventListener('click',()=>info.close());
+$('settings').addEventListener('click',()=>{const p=preferidos();$('preferidos').hidden=!p.length;$('preferidos').textContent='Mais tocados até agora: '+p.map(g=>groups[g][0]).join(', ')+'.';panel.showModal()});$('close').addEventListener('click',()=>panel.close());$('done').addEventListener('click',()=>panel.close());$('about').addEventListener('click',()=>info.showModal());$('closeInfo').addEventListener('click',()=>info.close());$('okInfo').addEventListener('click',()=>info.close());
 $('full').hidden=!document.fullscreenEnabled;$('full').addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{}});document.addEventListener('fullscreenchange',()=>{$('full').setAttribute('aria-label',document.fullscreenElement?'Sair da tela cheia':'Tela cheia');});
 new ResizeObserver(()=>layout(false)).observe(play);if(reduced.addEventListener)reduced.addEventListener('change',refresh);else reduced.addListener(refresh);
 if(!pool().includes(current))current=pool()[0];refresh();
